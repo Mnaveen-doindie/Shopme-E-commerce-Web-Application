@@ -45,12 +45,4 @@ In addition to the main features and functions, I also want to implement the fol
 ## Acknowledgements
 
 I appreciate Nam Ha Minh's guidance and resources during this project. His tutorials significantly aided our development. For more on Spring Boot and e-commerce, visit his Github and Youtube channel.
-
-- Nam Ha Minh's GitHub: [Github](https://github.com/namhaminh)
-- Nam Ha Minh's YouTube Channel: [Youtube](https://www.youtube.com/@CodeJava)
-
-Thanks for your contributions, Nam Ha Minh!
-
-
-
-
+\
